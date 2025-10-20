@@ -1,0 +1,88 @@
+<html>
+<head>
+    <title>Item sheet</title>
+    <script src="js/vending.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Raleway:ital,wght@0,744;1,744&display=swap" rel="stylesheet">
+</head>
+<body style="margin: 0; font-family: Lexend Deca;" onload="loadVendingItemData(), addItemModal()" >
+    <div class="header">
+        <a href="http://127.0.0.1:8080/login.html">Log out</a>
+        <a href="http://127.0.0.1:8080/items.html">Items</a>
+        <a href="http://127.0.0.1:8080/homepage.html">Main</a>
+        <img src="images/headerlogo.png" class="header-logo">
+    </div>
+    <h1 class="item-display">Item List</h1>
+    <input type="search" id="search" class="search-bar" placeholder="Search for item here" onkeyup="searchItems()">
+    <div id="dynamicItemList" class="item-display">
+        <table style="text-align: center;">
+            <tr>
+                <td>
+                    <h3>Item Name</h3>
+                    <img src="images/coke.jpg" style="height: 150px;">
+                </td>
+                <td>
+                    <h3>Item Name</h3>
+                    <img src="images/coke.jpg" style="height: 150px;">
+                </td>
+                <td>
+                    <h3>Item Name</h3>
+                    <img src="images/coke.jpg" style="height: 150px;">
+                </td>
+            </tr>
+        </table>
+    </div>
+    <!--ADD ITEM MODAL-->
+    <button id="createFormPopUp" class="create-item">&plus;Add Item</button>
+    <div id="addItemBG" class="add-item-bg">
+        <div id="addItemForm" class="add-item-content">
+            <span class="close">&times;</span>
+            <form id="NewItemForm" method="post" onsubmit="addItemInformation();return false">
+                <label for="name" style="font-size: 20px;">Item Name:</label><br>
+                <input type="text" id="name" name="name" maxlength="55" required class="textbox-form"><br>
+                
+                <label for="cost" style="font-size: 20px;">Item Cost:</label><br>
+                <input type="number" id="cost" name="cost" class="textbox-form" step="0.1" required><br>
+                
+                <label for="image" style="font-size: 20px;">Item Image:</label><br>
+                <input type="text" id="image" name="image" class="textbox-form" maxlength="255" required><br>
+                
+                <label for="availability" style="font-size: 20px;">Item Availability:</label><br>
+                <input type="radio" id="availability" name="availability" value="1">Yes
+                <input type="radio" id="availability" name="availability" value="0">No<br>
+
+                <label for="quantity" style="font-size: 20px;">Item Quantity:</label><br>
+                <input type="number" id="quantity" name="quantity" class="textbox-form" step="10"><br>
+
+                <button type="submit" class="submit-button">Add</button>
+            </form>
+        </div>
+    </div>
+    <!--EDIT MODAL-->
+    <div id="EditItemBG" class="edit-item-bg">
+        <div class="edit-item-content">
+            <span class="close-edit" onclick="hideEditForm()">&times;</span>
+            <form id="UpdateItemForm" onsubmit="updateItemData();return false">
+                <input type="hidden" id="EditItemId" name="itemid">
+                <h1>Editing Mode</h1>
+                <label for="editname" style="font-size: 20px;">Item Name:</label><br>
+                <input type="text" id="editname" name="editname" maxlength="55" required class="textbox-form"><br>
+                
+                <label for="editcost" style="font-size: 20px;">Item Cost:</label><br>
+                <input type="number" id="editcost" name="editcost" class="textbox-form" step="0.1" required><br>
+                
+                <label for="editimage" style="font-size: 20px;">Item Image:</label><br>
+                <input type="text" id="editimage" name="editimage" class="textbox-form" maxlength="255" required><br>
+                
+                <label for="editavailability" style="font-size: 20px;">Item Availability:</label><br>
+                <input type="radio" id="editavailabilityyes" name="editavailability" value="1">Yes
+                <input type="radio" id="editavailabilityno" name="editavailability" value="0">No<br>
+
+                <label for="editquantity" style="font-size: 20px;">Item Quantity:</label><br>
+                <input type="number" id="editquantity" name="editquantity" class="textbox-form" step="10"><br>
+
+                <button type="submit" class="edit-form-button">Edit</button>
+            </form>
+        </div>
+    </div>
+</body>

@@ -1,0 +1,33 @@
+<html>
+<head>
+    <title>Home Page</title>
+    <script src="./js/vending3.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Raleway:ital,wght@0,744;1,744&display=swap" rel="stylesheet">
+</head>
+<body style="margin: 0;">
+    <div class="header">
+        <a href="http://127.0.0.1:8080/login.html">Log out</a>
+        <a href="http://127.0.0.1:8080/items.html">Items</a>
+        <img src="images/headerlogo.png" class="header-logo">
+    </div>
+    <div class="map" style="background-color: #f3f3f3;">
+        <img src="images/TP Map.png" class="map-img">
+        <a href="http://127.0.0.1:8080/vending-list.html"><button class="vending-machine">View All Machines</button></a>
+        <!--one location pin for each school, opens up available machines located there-->
+        <div>
+            <button class="location-button" style="position: absolute; top: 200px; left: 290px;" onclick="showVendingSection(1)">
+                <img src="images/1.png">
+            </button>
+            <button class="location-button" style="position: absolute; top: 405px; left: 387px;" onclick="showVendingSection(2)">
+                <img src="images/1.png">
+            </button>
+            <button class="location-button" style="position: absolute; top: 300px; left: 715px;" onclick="showVendingSection(3)">
+                <img src="images/1.png">
+            </button>
+            <button class="location-button" style="position: absolute; top: 405px; left: 863px;" onclick="showVendingSection(4)">
+                <img src="images/1.png">
+            </button>
+        </div>
+    </div>
+</body>

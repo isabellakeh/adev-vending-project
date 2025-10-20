@@ -1,0 +1,40 @@
+<html>
+<head>
+    <title>Item sheet</title>
+    <script src="./js/vending2.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Raleway:ital,wght@0,744;1,744&display=swap" rel="stylesheet">
+</head>
+<body style="margin: 0; font-family: lexend deca; " onload="loadVendingMachine()">
+    <div class="header">
+        <a href="http://127.0.0.1:8080/login.html">Log out</a>
+        <a href="http://127.0.0.1:8080/items.html">Items</a>
+        <img src="images/headerlogo.png" class="header-logo">
+    </div>
+    <div class="container">
+        <div style="display: flex; justify-content: center;">
+            <img src="images/vending.png" style="height: 600px; margin-top: 30px;">
+            <img src="images/coke.jpg" id="item-1" style="height: 75px; position: absolute; top: 140px; left: 310px;">
+            <p style="position: absolute; top: 195px; left: 310px;" class="item-name" id="itemname1">item 1</p>
+            <img src="images/coke.jpg" id="item-2" style="height: 75px; position: absolute; top: 270px; left: 310px;">
+            <p style="position: absolute; top: 325px; left: 310px;" class="item-name" id="itemname2">item 1</p>
+            <img src="images/coke.jpg" id="item-3" style="height: 75px; position: absolute; top: 400px; left: 310px;">
+            <p style="position: absolute; top: 455px; left: 310px;" class="item-name" id="itemname3">item 1</p>
+        </div>
+        <div>
+            <br><h1 style="text-align: center;">Vending Machine Information</h1><br>
+            <h2>Location:</h2>
+            <p style="font-size: 20px;">
+            School: <span id="schoolname">School</span>
+            Block: <span id="blockname">Block</span>
+            Floor: <span id="floornumber">Floor</span>
+            </p>
+            <h2>Payment Method(s):</h2>
+            <p style="font-size: 20px;" id="paymentmethod">payment method</p>
+            <h2>Status:</h2>
+            <p style="font-size: 20px;" id="status">status</p>
+            <h2>Vendor:</h2>
+            <p style="font-size: 20px;" id="vendor">vendor name</p>
+        </div>
+    </div>
+</body> 

@@ -1,0 +1,489 @@
+.container {
+    display: grid;
+    margin: 0;
+    grid-template-columns: repeat(2, 1fr); 
+    height: 100vh;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+}
+
+.login-half {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    background-color: #ff3d00;
+    justify-content: center;
+}
+
+.login-box {
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    height: 60vh;
+    width: 53vh;
+    padding: 20px;
+    gap: 15px;
+}
+
+.textbox {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2) inset;
+    font-family: Lexend Deca;
+    font-size: large;
+    border-width: 1px;
+    padding: 15px;
+    width: 50vh;
+    color: rgb(112, 111, 111);
+}
+
+.login-button {
+    border-radius: 50px;
+    font-family: Lexend Deca;
+    font-size: large;
+    background-color: #ff3d00;
+    padding: 15px;
+    border: 0;
+    width: 35vh;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.login-button:hover {
+    transform: scale(1.05);
+}
+
+.login-button:active {
+    background-color: #a12601;
+    box-shadow: 0 5px #666 inset;
+    transform: translateY(4px);
+  }
+
+.header {
+    overflow: hidden;
+    background-color: #ff3d00;
+    padding: 15px;
+}
+    
+.header a {
+float: right;
+display: block;
+text-align: center;
+color: white;
+text-decoration: none;
+padding: 10px;
+font-family: Lexend Deca;
+}
+    
+.header a:hover {
+background-color: #a12601;
+font-weight: bold;
+}
+
+.header-logo {
+    float: left;
+    display: block;
+    padding:9px;
+}
+
+.map {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 90%;
+}
+
+.map-img {
+    height: 100%;
+    width: auto;
+}
+
+.edit-button {
+    border-radius: 25px;
+    font-family: Lexend Deca;
+    font-size: large;
+    background-color: #646eff;
+    padding: 15px;
+    border: 0;
+    width: 35vh;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.edit-button:hover {
+    transform: scale(1.05);
+}
+
+.edit-button:active {
+    background-color: #3239a3;
+    box-shadow: 0 5px #666 inset;
+    transform: translateY(4px);
+  }
+
+.delete-button {
+    border-radius: 25px;
+    font-family: Lexend Deca;
+    font-size: large;
+    background-color: #d30000;
+    padding: 15px;
+    border: 0;
+    width: 35vh;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.delete-button:hover {
+    transform: scale(1.05);
+}
+
+.delete-button:active {
+    background-color: #7f0000;
+    box-shadow: 0 5px #666 inset;
+    transform: translateY(4px);
+  }
+
+.vending-info {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: rgb(199, 199, 199);
+}
+
+.item-display {
+    display: flex;
+    flex-wrap: wrap; 
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    font-family: Lexend Deca;
+    padding: 5px;
+    text-align: center;
+}
+
+tr {
+    text-align: center;
+    padding: 5px;
+}
+
+td {
+    padding: 20px;
+}
+
+td:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: scale(1.10);
+    border-radius: 25px;
+}
+
+.edit-item-button {
+    border-radius: 25px;
+    font-family: Lexend Deca;
+    font-size: large;
+    background-color: #646eff;
+    padding: 10px;
+    border: 0;
+    width: 17vh;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 7px;
+}
+
+.edit-item-button:hover {
+    transform: scale(1.05);
+}
+
+.edit-item-button:active {
+    background-color: #3239a3;
+    box-shadow: 0 5px #666 inset;
+    transform: translateY(4px);
+  }
+
+.delete-item-button {
+    border-radius: 25px;
+    font-family: Lexend Deca;
+    font-size: large;
+    background-color: #d30000;
+    padding: 10px;
+    border: 0;
+    width: 17vh;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 7px;
+}
+
+.delete-item-button:hover {
+    transform: scale(1.05);
+}
+
+.delete-item-button:active {
+    background-color: #7f0000;
+    box-shadow: 0 5px #666 inset;
+    transform: translateY(4px);
+  }
+
+.create-item {
+    position: absolute;
+    top: 100px;
+    right: 10px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    font-family: Lexend Deca;
+    font-size: 20px;
+    padding: 10px;
+    background-color: rgb(192, 192, 192);
+    color: black;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: 0;
+}
+
+.create-item:hover {
+    transform: scale(1.05);
+}
+
+.create-item:active {
+    background-color: #767676;
+    box-shadow: 0 4px #3d3d3d inset;
+    transform: translateY(4px);
+}
+
+.add-item-bg {
+    display: none;
+    position: fixed; 
+    z-index: 1; 
+    padding-top: 100px; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgb(0,0,0); 
+    background-color: rgba(0,0,0,0.4); 
+}
+
+.add-item-content {
+    background-color: #ececec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    padding: 20px;
+    border: none;
+    width: 40%;
+    border-radius: 50px;
+    font-family: Lexend Deca;
+}
+
+.close {
+    color: #ff5555;
+    position: absolute;
+    float: right;
+    top:100px;
+    right: 475px;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.close:hover {
+  color: #df0000;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.submit-button {
+    border-radius: 50px;
+    font-family: Lexend Deca;
+    font-size: 25px;
+    background-color: #ff3d00;
+    padding: 10px;
+    border: 0;
+    width: 35vh;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 7px;
+    align-self: center;
+}
+
+.submit-button:hover {
+    transform: scale(1.05);
+}
+
+.submit-button:active {
+    background-color: #a12601;
+    box-shadow: 0 5px #666 inset;
+    transform: translateY(4px);
+    color: black;
+}
+
+.textbox-form {
+    border: none;
+    border-bottom: 2px solid rgb(0, 0, 0);
+    outline: 0;
+    font-family: Lexend Deca;
+    font-size: large;
+    padding: 10px;
+    width: 50vh;
+    color: rgb(112, 111, 111);
+    margin: 15px;
+    background-color: #ececec;
+}
+
+.textbox-form:focus {
+    border-bottom: 2px solid rgb(225, 0, 0);
+    outline: 0;
+}
+
+.edit-item-bg {
+    display: none;
+    position: fixed;  
+    padding-top: 100px; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgb(0,0,0); 
+    background-color: rgba(0,0,0,0.4); 
+}
+
+.edit-item-content {
+    background-color: #ececec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    padding: 10px;
+    border: none;
+    width: 40%;
+    border-radius: 50px;
+    font-family: Lexend Deca;
+}
+
+.close-edit {
+    color: #ff5555;
+    position: absolute;
+    float: right;
+    top:100px;
+    right: 475px;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.close-edit:hover {
+  color: #df0000;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.location-button {
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    position: absolute;
+}
+
+.location-button:hover {
+    transform: scale(1.2);
+}
+
+.edit-form-button {
+    border-radius: 25px;
+    font-family: Lexend Deca;
+    font-size: large;
+    background-color: #646eff;
+    padding: 10px;
+    border: 0;
+    width: 27vh;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 7px;
+}
+
+.edit-form-button:hover {
+    transform: scale(1.05);
+}
+
+.edit-form-button:active {
+    background-color: #3239a3;
+    box-shadow: 0 5px #666 inset;
+    transform: translateY(4px);
+}
+
+.search-bar {
+    position: absolute;
+    top: 100px;
+    right: 155px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    font-family: Lexend Deca;
+    font-size: 20px;
+    padding: 10px;
+    background-color: rgb(241, 241, 241);
+    color: black;
+    border-radius: 50px;
+    box-shadow: rgba(0, 0, 0, 0.04) 3px 3px 3px 3px inset;
+    border: 0;
+}
+
+.search-bar:hover
+.search-bar:focus {
+    border: 3px solid;
+    border-color: rgb(225, 0, 0);
+
+}
+
+[placeholder]:focus::-webkit-input-placeholder {
+    transition: text-indent 1s 0.1s ease; 
+    text-indent: -100%;
+    opacity: 1;
+}
+
+.vending-machine {
+    position: absolute;
+    top: 100px;
+    right: 10px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    font-family: Lexend Deca;
+    font-size: 20px;
+    padding: 10px;
+    background-color: rgb(236, 236, 236);
+    color: black;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: 2px solid;
+}
+
+.vending-machine:hover {
+    transform: scale(1.05);
+}
+
+.vending-machine:active {
+    background-color: #767676;
+    box-shadow: 0 4px #3d3d3d inset;
+    transform: translateY(4px);
+}
+
+.item-name {
+    text-align: center;
+    font-size: 25px;
+    height: 29px;
+    color: black;
+    background-color: white;
+}
